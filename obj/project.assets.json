@@ -7753,11 +7753,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\CodeFirstProject\\Library.CodeFirst\\Library.CodeFirst.csproj",
+      "projectUniqueName": "D:\\Wipro .NET with React\\Week 5\\Day 32\\Library.CodeFirst\\Library.CodeFirst.csproj",
       "projectName": "Library.CodeFirst",
-      "projectPath": "D:\\CodeFirstProject\\Library.CodeFirst\\Library.CodeFirst.csproj",
+      "projectPath": "D:\\Wipro .NET with React\\Week 5\\Day 32\\Library.CodeFirst\\Library.CodeFirst.csproj",
       "packagesPath": "C:\\Users\\ayush\\.nuget\\packages\\",
-      "outputPath": "D:\\CodeFirstProject\\Library.CodeFirst\\obj\\",
+      "outputPath": "D:\\Wipro .NET with React\\Week 5\\Day 32\\Library.CodeFirst\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
